@@ -1,0 +1,16 @@
+# 1) Install PyTorch + torchaudio for your machine first (https://pytorch.org/get-started/locally/):
+#      NVIDIA RTX 50-series / recent GPUs:  pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu128
+#      CPU only (fine for this project):    pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+# 2) Then:  pip install -r requirements.txt
+#
+# Tested with: torch 2.11.0+cu128, torchaudio 2.11.0, snntorch 1.0.0, numpy 2.5.4, scipy 1.18.1,
+#              matplotlib 3.11.2, pandas 3.1.1, Python 3.12 on Windows 11.
+torch>=2.7
+torchaudio>=2.7
+snntorch>=0.9
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pandas>=2.1
+tqdm>=4.66
+pytest>=8

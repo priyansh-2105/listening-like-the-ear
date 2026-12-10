@@ -1,0 +1,36 @@
+24 runs in the grid, 2 already done, 22 to train (3 at a time)
+  - medium_cochlea_s0
+  - medium_mel_s0
+  - deep_cochlea_s0
+  - deep_mel_s0
+  - cnn_mel_s0
+  - lstm_mel_s0
+  - shallow_cochlea_s1
+  - shallow_mel_s1
+  - medium_cochlea_s1
+  - medium_mel_s1
+  - deep_cochlea_s1
+  - deep_mel_s1
+  - cnn_mel_s1
+  - lstm_mel_s1
+  - shallow_cochlea_s2
+  - shallow_mel_s2
+  - medium_cochlea_s2
+  - medium_mel_s2
+  - deep_cochlea_s2
+  - deep_mel_s2
+  - cnn_mel_s2
+  - lstm_mel_s2
+started medium_cochlea_s0 (4 CPU threads)
+started medium_mel_s0 (4 CPU threads)
+started deep_cochlea_s0 (4 CPU threads)
+[1/22] done medium_mel_s0: clean 85.1% | 0 dB 50.1% (7.5 min)
+started deep_mel_s0 (4 CPU threads)
+[2/22] done medium_cochlea_s0: clean 85.1% | 0 dB 44.0% (10.3 min)
+started cnn_mel_s0 (4 CPU threads)
+[3/22] done deep_cochlea_s0: clean 84.9% | 0 dB 39.0% (13.0 min)
+started lstm_mel_s0 (4 CPU threads)
+[4/22] done cnn_mel_s0: clean 98.6% | 0 dB 86.3% (5.8 min)
+started shallow_cochlea_s1 (4 CPU threads)
+[5/22] done deep_mel_s0: clean 84.2% | 0 dB 47.3% (8.9 min)
+started shallow_mel_s1 (4 CPU threads)

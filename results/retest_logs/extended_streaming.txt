@@ -1,0 +1,49 @@
+=== medium_cochlea_s0 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.9015      661     1035       0.532     332495
+ 20 dB  0.8847      606      961       0.564     307325
+ 10 dB  0.8091      529      847       0.588     270265
+  5 dB  0.7237      471      751       0.592     240839
+  0 dB  0.5909      407      616       0.578     204386
+
+=== medium_cochlea_s1 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.8979      661     1098       0.510     338134
+ 20 dB  0.8861      606     1013       0.547     311547
+ 10 dB  0.8049      529      893       0.566     274036
+  5 dB  0.7227      471      795       0.571     244607
+  0 dB  0.5995      407      664       0.560     209335
+
+=== medium_cochlea_s2 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.8943      661     1339       0.447     362076
+ 20 dB  0.8782      606     1226       0.479     332873
+ 10 dB  0.7952      529     1094       0.490     294719
+  5 dB  0.7173      471      997       0.489     266148
+  0 dB  0.6021      407      868       0.472     232356
+
+=== medium_mel_s0 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.8900      462      855       0.676     253046
+ 20 dB  0.8638      684      918       0.539     329156
+ 10 dB  0.7205      800      917       0.420     364869
+  5 dB  0.5874      929      876       0.325     398690
+  0 dB  0.4258     1112      834       0.219     449139
+
+=== medium_mel_s1 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.8822      462      900       0.648     259870
+ 20 dB  0.8672      684      975       0.523     335981
+ 10 dB  0.7120      800      993       0.397     373603
+  5 dB  0.5909      929      942       0.316     405160
+  0 dB  0.4121     1112      904       0.204     455263
+
+=== medium_mel_s2 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.8779      462     1070       0.573     277494
+ 20 dB  0.8603      684     1174       0.463     355898
+ 10 dB  0.7132      800     1204       0.356     394254
+  5 dB  0.5836      929     1188       0.276     429049
+  0 dB  0.4288     1112     1170       0.188     480385
+
+EXIT 0

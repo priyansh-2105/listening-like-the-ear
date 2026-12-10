@@ -1,0 +1,32 @@
+9 runs, 0 already done, 9 to train (3 at a time)
+  - medium_mel_rate_gain0.5_top30_s0
+  - medium_mel_rate_gain0.5_top40_s0
+  - medium_mel_rate_gain0.5_top80_s0
+  - medium_mel_rate_gain0.75_top30_s0
+  - medium_mel_rate_gain0.75_top40_s0
+  - medium_mel_rate_gain0.75_top80_s0
+  - medium_mel_rate_gain1_top30_s0
+  - medium_mel_rate_gain1_top40_s0
+  - medium_mel_rate_gain1_top80_s0
+started medium_mel_rate_gain0.5_top30_s0 (4 CPU threads)
+started medium_mel_rate_gain0.5_top40_s0 (4 CPU threads)
+started medium_mel_rate_gain0.5_top80_s0 (4 CPU threads)
+[1/9] done medium_mel_rate_gain0.5_top30_s0: val: clean 88.2% | 0 dB 35.5% (4.2 min)
+[2/9] done medium_mel_rate_gain0.5_top40_s0: val: clean 89.4% | 0 dB 33.4% (4.2 min)
+[3/9] done medium_mel_rate_gain0.5_top80_s0: val: clean 80.5% | 0 dB 36.4% (4.2 min)
+started medium_mel_rate_gain0.75_top30_s0 (4 CPU threads)
+started medium_mel_rate_gain0.75_top40_s0 (4 CPU threads)
+started medium_mel_rate_gain0.75_top80_s0 (4 CPU threads)
+[4/9] done medium_mel_rate_gain0.75_top30_s0: val: clean 91.4% | 0 dB 36.7% (4.8 min)
+[5/9] done medium_mel_rate_gain0.75_top40_s0: val: clean 91.8% | 0 dB 30.1% (4.8 min)
+[6/9] done medium_mel_rate_gain0.75_top80_s0: val: clean 82.8% | 0 dB 41.2% (4.8 min)
+started medium_mel_rate_gain1_top30_s0 (4 CPU threads)
+started medium_mel_rate_gain1_top40_s0 (4 CPU threads)
+started medium_mel_rate_gain1_top80_s0 (4 CPU threads)
+[7/9] done medium_mel_rate_gain1_top30_s0: val: clean 92.2% | 0 dB 36.4% (4.8 min)
+[8/9] done medium_mel_rate_gain1_top40_s0: val: clean 92.9% | 0 dB 31.5% (4.9 min)
+[9/9] done medium_mel_rate_gain1_top80_s0: val: clean 87.7% | 0 dB 45.2% (4.9 min)
+
+best on validation so far: rate_gain 1, top 30 (score 69.9)
+summary -> results\sweep_mel\summary.md
+figure  -> results\sweep_mel\sweep.png

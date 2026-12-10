@@ -1,0 +1,161 @@
+=== cnn_mel_s0 -> metrics_extended.json
+   SNR     acc
+ clean  0.9861
+ 20 dB  0.9758
+ 10 dB  0.9540
+  5 dB  0.9192
+  0 dB  0.8417
+
+=== cnn_mel_s1 -> metrics_extended.json
+   SNR     acc
+ clean  0.9849
+ 20 dB  0.9756
+ 10 dB  0.9444
+  5 dB  0.8961
+  0 dB  0.7912
+
+=== cnn_mel_s2 -> metrics_extended.json
+   SNR     acc
+ clean  0.9873
+ 20 dB  0.9776
+ 10 dB  0.9578
+  5 dB  0.9283
+  0 dB  0.8555
+
+=== lstm_mel_s0 -> metrics_extended.json
+   SNR     acc
+ clean  0.9710
+ 20 dB  0.9481
+ 10 dB  0.9126
+  5 dB  0.8644
+  0 dB  0.7760
+
+=== lstm_mel_s1 -> metrics_extended.json
+   SNR     acc
+ clean  0.9728
+ 20 dB  0.9538
+ 10 dB  0.9200
+  5 dB  0.8723
+  0 dB  0.7820
+
+=== lstm_mel_s2 -> metrics_extended.json
+   SNR     acc
+ clean  0.9680
+ 20 dB  0.9514
+ 10 dB  0.9132
+  5 dB  0.8596
+  0 dB  0.7503
+
+=== cnn_mel_s0 -> metrics_extended.json
+   SNR     acc
+ clean  0.9861
+ 20 dB  0.9758
+ 10 dB  0.9540
+  5 dB  0.9192
+  0 dB  0.8417
+
+=== cnn_mel_s1 -> metrics_extended.json
+   SNR     acc
+ clean  0.9849
+ 20 dB  0.9756
+ 10 dB  0.9444
+  5 dB  0.8961
+  0 dB  0.7912
+
+=== cnn_mel_s2 -> metrics_extended.json
+   SNR     acc
+ clean  0.9873
+ 20 dB  0.9776
+ 10 dB  0.9578
+  5 dB  0.9283
+  0 dB  0.8555
+
+=== deep_mel_s0 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.9039      197     1455       0.547     289399
+ 20 dB  0.9000      200     1457       0.543     290531
+ 10 dB  0.7073      272     1645       0.369     343494
+  5 dB  0.5242      429     1856       0.229     411181
+  0 dB  0.3638      699     2164       0.127     514938
+
+=== deep_mel_s1 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.9233      197     1541       0.531     314073
+ 20 dB  0.9111      200     1544       0.523     315514
+ 10 dB  0.7525      272     1851       0.354     389725
+  5 dB  0.5555      429     1972       0.231     452061
+  0 dB  0.3690      699     2009       0.136     528462
+
+=== deep_mel_s2 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.9045      197     1303       0.603     270173
+ 20 dB  0.9020      200     1301       0.601     270849
+ 10 dB  0.7433      272     1523       0.414     327103
+  5 dB  0.5472      429     1644       0.264     389067
+  0 dB  0.3743      699     1671       0.158     467332
+
+=== lstm_mel_s0 -> metrics_extended.json
+   SNR     acc
+ clean  0.9710
+ 20 dB  0.9481
+ 10 dB  0.9126
+  5 dB  0.8644
+  0 dB  0.7760
+
+=== lstm_mel_s1 -> metrics_extended.json
+   SNR     acc
+ clean  0.9728
+ 20 dB  0.9538
+ 10 dB  0.9200
+  5 dB  0.8723
+  0 dB  0.7820
+
+=== lstm_mel_s2 -> metrics_extended.json
+   SNR     acc
+ clean  0.9680
+ 20 dB  0.9514
+ 10 dB  0.9132
+  5 dB  0.8596
+  0 dB  0.7503
+
+=== medium_mel_s0 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.9293      197      939       0.818     174764
+ 20 dB  0.9145      200      943       0.800     176202
+ 10 dB  0.7637      272     1128       0.546     221328
+  5 dB  0.5707      429     1318       0.327     287536
+  0 dB  0.3785      699     1568       0.167     391994
+
+=== medium_mel_s1 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.9166      197      914       0.825     170555
+ 20 dB  0.9114      200      915       0.818     171537
+ 10 dB  0.7489      272      988       0.594     201793
+  5 dB  0.5536      429     1218       0.336     272319
+  0 dB  0.3725      699     1607       0.161     390579
+
+=== medium_mel_s2 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.9215      197      890       0.848     169686
+ 20 dB  0.9146      200      891       0.838     170863
+ 10 dB  0.7593      272     1051       0.574     213290
+  5 dB  0.5676      429     1285       0.331     286633
+  0 dB  0.3964      699     1594       0.173     398514
+
+=== shallow_mel_s1 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.9130      197     1033       0.742     161523
+ 20 dB  0.9062      200     1034       0.735     162051
+ 10 dB  0.7252      272     1140       0.514     185271
+  5 dB  0.5242      429     1361       0.293     234597
+  0 dB  0.3592      699     1544       0.160     293345
+
+=== shallow_mel_s2 -> metrics_extended.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.9076      197     1219       0.641     186069
+ 20 dB  0.9028      200     1219       0.636     186556
+ 10 dB  0.7688      272     1286       0.493     204653
+  5 dB  0.5505      429     1440       0.295     244967
+  0 dB  0.3893      699     1687       0.163     312158
+
+EXIT 0

@@ -1,0 +1,23 @@
+6 runs in the grid, 0 already done, 6 to train (2 at a time)
+  - medium_cochlea_s0
+  - medium_mel_s0
+  - medium_cochlea_s1
+  - medium_mel_s1
+  - medium_cochlea_s2
+  - medium_mel_s2
+started medium_cochlea_s0 (6 CPU threads)
+started medium_mel_s0 (6 CPU threads)
+[1/6] done medium_mel_s0: clean 89.0% | 0 dB 40.4% (12.4 min)
+started medium_cochlea_s1 (6 CPU threads)
+[2/6] done medium_cochlea_s0: clean 90.2% | 0 dB 61.4% (13.2 min)
+started medium_mel_s1 (6 CPU threads)
+[3/6] done medium_cochlea_s1: clean 89.8% | 0 dB 62.3% (12.9 min)
+started medium_cochlea_s2 (6 CPU threads)
+[4/6] done medium_mel_s1: clean 88.2% | 0 dB 38.6% (12.3 min)
+started medium_mel_s2 (6 CPU threads)
+[5/6] done medium_mel_s2: clean 87.8% | 0 dB 41.4% (11.8 min)
+[6/6] done medium_cochlea_s2: clean 89.4% | 0 dB 63.2% (14.0 min)
+
+grid finished in 39.3 min
+figures -> results\streaming\figures
+tables  -> results\streaming\summary.md

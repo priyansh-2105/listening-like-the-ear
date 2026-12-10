@@ -1,0 +1,41 @@
+=== lstm_mel_s1: non-spiking BiLSTM baseline (diagram Path C) | input 'mel' | 150,020 params | 14,746,112 MACs/clip
+    clean training | 30 epochs | device cpu
+front end computed for train + val in 2.1s
+epoch   1/30 | loss 1.3358 | train 0.347 | val 0.490 | 13.0s
+epoch   2/30 | loss 0.9094 | train 0.611 | val 0.582 | 12.9s
+epoch   3/30 | loss 0.7072 | train 0.716 | val 0.813 | 13.3s
+epoch   4/30 | loss 0.5705 | train 0.799 | val 0.830 | 12.9s
+epoch   5/30 | loss 0.4533 | train 0.846 | val 0.894 | 12.8s
+epoch   6/30 | loss 0.3484 | train 0.880 | val 0.910 | 12.8s
+epoch   7/30 | loss 0.2799 | train 0.908 | val 0.908 | 12.5s
+epoch   8/30 | loss 0.2435 | train 0.917 | val 0.912 | 12.5s
+epoch   9/30 | loss 0.2105 | train 0.929 | val 0.929 | 12.8s
+epoch  10/30 | loss 0.1835 | train 0.935 | val 0.939 | 13.3s
+epoch  11/30 | loss 0.1571 | train 0.946 | val 0.942 | 13.1s
+epoch  12/30 | loss 0.1372 | train 0.952 | val 0.952 | 12.7s
+epoch  13/30 | loss 0.1162 | train 0.959 | val 0.950 | 12.9s
+epoch  14/30 | loss 0.1106 | train 0.961 | val 0.965 | 13.0s
+epoch  15/30 | loss 0.1069 | train 0.962 | val 0.963 | 12.4s
+epoch  16/30 | loss 0.0919 | train 0.967 | val 0.969 | 12.4s
+epoch  17/30 | loss 0.0820 | train 0.970 | val 0.970 | 13.8s
+epoch  18/30 | loss 0.0721 | train 0.975 | val 0.970 | 13.4s
+epoch  19/30 | loss 0.0666 | train 0.976 | val 0.970 | 12.7s
+epoch  20/30 | loss 0.0643 | train 0.978 | val 0.973 | 12.7s
+epoch  21/30 | loss 0.0547 | train 0.981 | val 0.975 | 12.5s
+epoch  22/30 | loss 0.0475 | train 0.983 | val 0.973 | 13.1s
+epoch  23/30 | loss 0.0471 | train 0.983 | val 0.971 | 14.7s
+epoch  24/30 | loss 0.0417 | train 0.985 | val 0.973 | 14.7s
+epoch  25/30 | loss 0.0377 | train 0.986 | val 0.975 | 14.5s
+epoch  26/30 | loss 0.0353 | train 0.988 | val 0.973 | 14.7s
+epoch  27/30 | loss 0.0367 | train 0.988 | val 0.973 | 14.5s
+epoch  28/30 | loss 0.0328 | train 0.988 | val 0.973 | 14.5s
+epoch  29/30 | loss 0.0322 | train 0.988 | val 0.972 | 14.5s
+epoch  30/30 | loss 0.0327 | train 0.989 | val 0.973 | 14.6s
+best epoch 21 (val acc 0.9745), trained in 6.7 min; testing at every SNR / noise type ...
+test results (mean over noise types):
+   SNR     acc
+ clean  0.9728
+ 20 dB  0.9538
+ 10 dB  0.9212
+  5 dB  0.8800
+  0 dB  0.7982

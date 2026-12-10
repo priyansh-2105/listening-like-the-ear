@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# dataset archive (2.3 GB) and cache (0.5 GB): rebuild with `python prepare_data.py`
+data/
+# per-run weights, checkpoints and raw stdout, in every results folder;
+# metrics*.json / config.json / log.txt / predictions stay shareable
+results/**/model.pt
+results/**/checkpoint.pt
+results/**/stdout.txt

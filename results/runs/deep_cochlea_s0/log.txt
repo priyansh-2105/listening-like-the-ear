@@ -1,0 +1,41 @@
+=== deep_cochlea_s0: Model 3 - cortical hierarchy (deep SNN) | input 'cochlea' | 68,744 params
+    clean training | 30 epochs | device cpu
+front end computed for train + val in 45.3s
+epoch   1/30 | loss 1.3696 | train 0.329 | val 0.497 | spikes/clip in   983 net   1879 | 22.5s
+epoch   2/30 | loss 1.0440 | train 0.540 | val 0.551 | spikes/clip in   983 net   1633 | 25.9s
+epoch   3/30 | loss 0.9844 | train 0.559 | val 0.533 | spikes/clip in   983 net   1748 | 22.4s
+epoch   4/30 | loss 0.9200 | train 0.587 | val 0.676 | spikes/clip in   983 net   2023 | 22.7s
+epoch   5/30 | loss 0.8319 | train 0.630 | val 0.629 | spikes/clip in   983 net   1887 | 22.7s
+epoch   6/30 | loss 0.7651 | train 0.660 | val 0.640 | spikes/clip in   983 net   1863 | 23.1s
+epoch   7/30 | loss 0.7391 | train 0.674 | val 0.772 | spikes/clip in   983 net   1828 | 22.6s
+epoch   8/30 | loss 0.6882 | train 0.703 | val 0.788 | spikes/clip in   983 net   1571 | 23.5s
+epoch   9/30 | loss 0.6883 | train 0.710 | val 0.787 | spikes/clip in   983 net   1767 | 21.5s
+epoch  10/30 | loss 0.6502 | train 0.724 | val 0.794 | spikes/clip in   983 net   1689 | 22.9s
+epoch  11/30 | loss 0.6283 | train 0.737 | val 0.801 | spikes/clip in   983 net   1830 | 23.6s
+epoch  12/30 | loss 0.5973 | train 0.758 | val 0.809 | spikes/clip in   983 net   1603 | 22.1s
+epoch  13/30 | loss 0.5452 | train 0.783 | val 0.821 | spikes/clip in   983 net   1687 | 16.7s
+epoch  14/30 | loss 0.5328 | train 0.795 | val 0.817 | spikes/clip in   983 net   1804 | 21.4s
+epoch  15/30 | loss 0.5283 | train 0.795 | val 0.818 | spikes/clip in   983 net   1615 | 21.4s
+epoch  16/30 | loss 0.5258 | train 0.797 | val 0.852 | spikes/clip in   983 net   1709 | 20.9s
+epoch  17/30 | loss 0.4881 | train 0.813 | val 0.842 | spikes/clip in   983 net   1647 | 20.3s
+epoch  18/30 | loss 0.4795 | train 0.818 | val 0.858 | spikes/clip in   983 net   1698 | 20.2s
+epoch  19/30 | loss 0.4685 | train 0.821 | val 0.857 | spikes/clip in   983 net   1605 | 19.3s
+epoch  20/30 | loss 0.4660 | train 0.823 | val 0.858 | spikes/clip in   983 net   1718 | 21.3s
+epoch  21/30 | loss 0.4517 | train 0.827 | val 0.859 | spikes/clip in   983 net   1725 | 20.4s
+epoch  22/30 | loss 0.4405 | train 0.832 | val 0.871 | spikes/clip in   983 net   1736 | 22.2s
+epoch  23/30 | loss 0.4361 | train 0.833 | val 0.869 | spikes/clip in   983 net   1638 | 23.3s
+epoch  24/30 | loss 0.4221 | train 0.838 | val 0.872 | spikes/clip in   983 net   1694 | 23.1s
+epoch  25/30 | loss 0.4191 | train 0.840 | val 0.865 | spikes/clip in   983 net   1699 | 23.1s
+epoch  26/30 | loss 0.4164 | train 0.841 | val 0.866 | spikes/clip in   983 net   1696 | 18.7s
+epoch  27/30 | loss 0.4157 | train 0.842 | val 0.865 | spikes/clip in   983 net   1673 | 14.8s
+epoch  28/30 | loss 0.4090 | train 0.845 | val 0.876 | spikes/clip in   983 net   1672 | 15.0s
+epoch  29/30 | loss 0.4131 | train 0.842 | val 0.875 | spikes/clip in   983 net   1669 | 15.5s
+epoch  30/30 | loss 0.4141 | train 0.846 | val 0.876 | spikes/clip in   983 net   1668 | 15.2s
+best epoch 28 (val acc 0.8765), trained in 10.5 min; testing at every SNR / noise type ...
+test results (mean over noise types):
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.8489     1010     1682       0.315     567944
+ 20 dB  0.7469      596     1259       0.403     386592
+ 10 dB  0.6094      432     1024       0.419     303912
+  5 dB  0.5071      348      895       0.408     260606
+  0 dB  0.3902      268      752       0.383     216413

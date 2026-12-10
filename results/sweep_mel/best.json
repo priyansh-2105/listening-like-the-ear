@@ -1,0 +1,18 @@
+{
+  "model": "medium",
+  "encoding": "mel",
+  "setting": {
+    "encoder.rate_gain": 1.0,
+    "encoder.top_db": 30
+  },
+  "label": "rate_gain1_top30",
+  "val_score": 0.6994771241830063,
+  "val_acc": {
+    "clean": 0.9215686274509803,
+    "20": 0.9213071895424836,
+    "10": 0.7444444444444442,
+    "5": 0.5457516339869282,
+    "0": 0.3643137254901961
+  },
+  "complete": true
+}

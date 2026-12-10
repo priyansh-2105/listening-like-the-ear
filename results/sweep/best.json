@@ -1,0 +1,18 @@
+{
+  "model": "medium",
+  "encoding": "cochlea",
+  "setting": {
+    "encoder.delta_db": 10,
+    "encoder.range_db": 30
+  },
+  "label": "delta10_range30",
+  "val_score": 0.853673202614379,
+  "val_acc": {
+    "clean": 0.9392156862745098,
+    "20": 0.9294117647058823,
+    "10": 0.8874509803921569,
+    "5": 0.8215686274509804,
+    "0": 0.6907189542483659
+  },
+  "complete": true
+}

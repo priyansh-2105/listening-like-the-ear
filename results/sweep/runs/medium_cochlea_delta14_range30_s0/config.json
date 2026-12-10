@@ -1,0 +1,97 @@
+{
+  "model": "medium",
+  "encoding": "cochlea",
+  "seed": 0,
+  "run_name": "medium_cochlea_delta14_range30_s0",
+  "out_dir": "results/sweep/runs",
+  "data": {
+    "root": "data",
+    "words": [
+      "yes",
+      "no",
+      "up",
+      "down"
+    ],
+    "sample_rate": 16000,
+    "clip_samples": 16000,
+    "noise_types": [
+      "white_noise",
+      "pink_noise",
+      "running_tap",
+      "doing_the_dishes",
+      "exercise_bike"
+    ],
+    "noise_split": [
+      0.6,
+      0.8
+    ]
+  },
+  "encoder": {
+    "n_channels": 32,
+    "f_min": 50.0,
+    "f_max": 7600.0,
+    "win_ms": 20.0,
+    "hop_ms": 10.0,
+    "num_steps": 100,
+    "top_db": 80.0,
+    "gt_order": 4,
+    "gt_ir_ms": 128.0,
+    "delta_db": 14.0,
+    "floor_quantile": 0.2,
+    "tau_rise_ms": 500.0,
+    "tau_fall_ms": 50.0,
+    "fixed_db": 30.0,
+    "range_db": 30.0,
+    "n_fft": 512,
+    "rate_gain": 1.0
+  },
+  "net": {
+    "hidden": 128,
+    "conv_channels": 64,
+    "conv_kernel": 5,
+    "pool": 2,
+    "beta": 0.9,
+    "learn_beta": true,
+    "threshold": 1.0,
+    "surrogate_slope": 25.0,
+    "readout": "mean",
+    "dropout": 0.1,
+    "neuron_impl": "fast",
+    "cnn_channels": [
+      16,
+      32,
+      64,
+      64
+    ],
+    "lstm_hidden": 64,
+    "lstm_layers": 2,
+    "baseline_dropout": 0.2
+  },
+  "train": {
+    "epochs": 30,
+    "batch_size": 128,
+    "lr": 0.002,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "time_shift_ms": 100.0,
+    "noise_aug_prob": 0.0,
+    "noise_aug_snr": [
+      0.0,
+      20.0
+    ],
+    "spike_reg": 0.0,
+    "device": "cpu",
+    "threads": 4
+  },
+  "eval": {
+    "snrs": [
+      20,
+      10,
+      5,
+      0
+    ],
+    "seed": 1234,
+    "batch_size": 256,
+    "split": "val"
+  }
+}

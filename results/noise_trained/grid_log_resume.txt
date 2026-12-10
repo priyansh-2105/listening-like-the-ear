@@ -1,0 +1,17 @@
+6 runs in the grid, 2 already done, 4 to train (3 at a time)
+  - medium_cochlea_s0_aug (resumes from its checkpoint)
+  - medium_cochlea_s1_aug (resumes from its checkpoint)
+  - medium_cochlea_s2_aug
+  - medium_mel_s2_aug
+started medium_cochlea_s0_aug (4 CPU threads)
+started medium_cochlea_s1_aug (4 CPU threads)
+started medium_cochlea_s2_aug (4 CPU threads)
+[1/4] done medium_cochlea_s0_aug: clean 92.2% | 0 dB 81.5% (5.8 min)
+[2/4] done medium_cochlea_s1_aug: clean 91.6% | 0 dB 81.2% (5.8 min)
+started medium_mel_s2_aug (4 CPU threads)
+[3/4] done medium_mel_s2_aug: clean 91.2% | 0 dB 73.6% (8.5 min)
+[4/4] done medium_cochlea_s2_aug: clean 91.8% | 0 dB 84.0% (21.8 min)
+
+grid finished in 21.8 min
+figures -> results\noise_trained\figures
+tables  -> results\noise_trained\summary.md

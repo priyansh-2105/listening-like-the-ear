@@ -1,0 +1,32 @@
+33 runs in the grid, 24 already done, 9 to train (3 at a time)
+  - medium_gammatone_rate_s0
+  - medium_mel_adaptive_s0
+  - medium_cochlea_fixed_s0
+  - medium_gammatone_rate_s1
+  - medium_mel_adaptive_s1
+  - medium_cochlea_fixed_s1
+  - medium_gammatone_rate_s2
+  - medium_mel_adaptive_s2
+  - medium_cochlea_fixed_s2
+started medium_gammatone_rate_s0 (4 CPU threads)
+started medium_mel_adaptive_s0 (4 CPU threads)
+started medium_cochlea_fixed_s0 (4 CPU threads)
+[1/9] done medium_mel_adaptive_s0: clean 85.6% | 0 dB 45.0% (6.3 min)
+started medium_gammatone_rate_s1 (4 CPU threads)
+[2/9] done medium_cochlea_fixed_s0: clean 91.2% | 0 dB 26.7% (7.1 min)
+started medium_mel_adaptive_s1 (4 CPU threads)
+[3/9] done medium_gammatone_rate_s0: clean 84.5% | 0 dB 36.0% (7.3 min)
+started medium_cochlea_fixed_s1 (4 CPU threads)
+[4/9] done medium_mel_adaptive_s1: clean 86.0% | 0 dB 41.9% (5.5 min)
+started medium_gammatone_rate_s2 (4 CPU threads)
+[5/9] done medium_gammatone_rate_s1: clean 84.6% | 0 dB 37.4% (6.4 min)
+started medium_mel_adaptive_s2 (4 CPU threads)
+[6/9] done medium_cochlea_fixed_s1: clean 90.8% | 0 dB 25.4% (6.1 min)
+started medium_cochlea_fixed_s2 (4 CPU threads)
+[7/9] done medium_mel_adaptive_s2: clean 86.1% | 0 dB 47.7% (5.5 min)
+[8/9] done medium_gammatone_rate_s2: clean 86.9% | 0 dB 38.1% (6.1 min)
+[9/9] done medium_cochlea_fixed_s2: clean 90.5% | 0 dB 28.5% (5.7 min)
+
+grid finished in 19.0 min
+figures -> results\figures
+tables  -> results\summary.md

@@ -1,0 +1,16 @@
+best validation setting: delta 10, range 30 (score 85.4); confirming with seeds [0, 1, 2] on the test set
+3 runs, 0 already done, 3 to train (3 at a time)
+  - medium_cochlea_delta10_range30_s0
+  - medium_cochlea_delta10_range30_s1
+  - medium_cochlea_delta10_range30_s2
+started medium_cochlea_delta10_range30_s0 (4 CPU threads)
+started medium_cochlea_delta10_range30_s1 (4 CPU threads)
+started medium_cochlea_delta10_range30_s2 (4 CPU threads)
+[1/3] done medium_cochlea_delta10_range30_s0: clean 92.0% | 0 dB 69.2% (6.6 min)
+[2/3] done medium_cochlea_delta10_range30_s1: clean 92.4% | 0 dB 68.9% (6.6 min)
+[3/3] done medium_cochlea_delta10_range30_s2: clean 91.2% | 0 dB 72.0% (6.6 min)
+
+best on validation so far: delta 10, range 30 (score 85.4)
+summary -> results\sweep\summary.md
+figure  -> results\sweep\sweep.png
+confirm -> results\sweep\confirm.png

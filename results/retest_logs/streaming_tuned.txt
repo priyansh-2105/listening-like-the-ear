@@ -1,0 +1,145 @@
+=== deep_cochlea_s0 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.7897      661     1540       0.359     445954
+ 20 dB  0.8628      561     1453       0.428     405833
+ 10 dB  0.8452      452     1281       0.488     348667
+  5 dB  0.7697      380     1144       0.505     307282
+  0 dB  0.6300      305      969       0.494     259452
+
+=== deep_cochlea_s1 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.7909      661     1369       0.389     426160
+ 20 dB  0.8512      561     1248       0.470     377875
+ 10 dB  0.8439      452     1050       0.562     312559
+  5 dB  0.7860      380      900       0.614     266092
+  0 dB  0.6712      305      697       0.670     210639
+
+=== deep_cochlea_s2 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.7934      661     1813       0.321     476089
+ 20 dB  0.8570      561     1695       0.380     432209
+ 10 dB  0.8636      452     1488       0.445     368319
+  5 dB  0.8138      380     1322       0.478     321095
+  0 dB  0.7153      305     1102       0.508     265262
+
+=== deep_mel_s0 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.6562      462     1813       0.288     407830
+ 20 dB  0.5911      726     2058       0.212     504850
+ 10 dB  0.3949      858     2403       0.121     595718
+  5 dB  0.3471     1003     2546       0.098     650180
+  0 dB  0.2992     1205     2690       0.077     720934
+
+=== deep_mel_s1 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.6544      462     1794       0.290     429786
+ 20 dB  0.5653      726     1958       0.211     529136
+ 10 dB  0.3967      858     2236       0.128     614987
+  5 dB  0.3387     1003     2344       0.101     671518
+  0 dB  0.3032     1205     2389       0.084     732945
+
+=== deep_mel_s2 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.6284      462     1509       0.319     379384
+ 20 dB  0.5663      726     1583       0.245     462930
+ 10 dB  0.4066      858     1800       0.153     537796
+  5 dB  0.3463     1003     1890       0.120     591377
+  0 dB  0.3044     1205     1912       0.098     650263
+
+=== medium_cochlea_s0 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.7903      661     1275       0.408     356081
+ 20 dB  0.8732      561     1073       0.534     302706
+ 10 dB  0.8770      452      871       0.663     246484
+  5 dB  0.8234      380      727       0.744     207543
+  0 dB  0.6939      305      538       0.823     162224
+
+=== medium_cochlea_s1 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.8169      661     1046       0.479     331331
+ 20 dB  0.8828      561      909       0.600     285264
+ 10 dB  0.8852      452      755       0.733     233571
+  5 dB  0.8211      380      639       0.806     197278
+  0 dB  0.6970      305      489       0.878     156078
+
+=== medium_cochlea_s2 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.7946      661     1143       0.440     334290
+ 20 dB  0.8712      561      982       0.564     287714
+ 10 dB  0.8766      452      821       0.689     237551
+  5 dB  0.8377      380      714       0.766     203799
+  0 dB  0.7308      305      586       0.820     166810
+
+=== medium_mel_s0 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.6550      462     1247       0.383     287001
+ 20 dB  0.5176      726     1434       0.240     386184
+ 10 dB  0.4160      858     1634       0.167     450611
+  5 dB  0.3485     1003     1794       0.125     510867
+  0 dB  0.3055     1205     1906       0.098     583090
+
+=== medium_mel_s1 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.6580      462     1257       0.383     284447
+ 20 dB  0.5821      726     1571       0.253     392742
+ 10 dB  0.4151      858     1768       0.158     454899
+  5 dB  0.3473     1003     1959       0.117     517869
+  0 dB  0.2962     1205     2170       0.088     598674
+
+=== medium_mel_s2 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.6453      462     1135       0.404     275595
+ 20 dB  0.5353      726     1479       0.243     394407
+ 10 dB  0.4240      858     1710       0.165     463270
+  5 dB  0.3498     1003     1898       0.121     527359
+  0 dB  0.3124     1205     2064       0.096     604885
+
+=== shallow_cochlea_s0 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.8344      661     1355       0.414     263545
+ 20 dB  0.8839      561     1182       0.507     227906
+ 10 dB  0.8792      452      980       0.614     187272
+  5 dB  0.8234      380      839       0.676     159354
+  0 dB  0.7016      305      667       0.722     127045
+
+=== shallow_cochlea_s1 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.8375      661     1298       0.427     256039
+ 20 dB  0.8924      561     1110       0.534     218373
+ 10 dB  0.8837      452      900       0.653     176758
+  5 dB  0.8341      380      754       0.736     148085
+  0 dB  0.7192      305      583       0.810     115981
+
+=== shallow_cochlea_s2 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.8260      661     1403       0.400     269853
+ 20 dB  0.8787      561     1266       0.481     238986
+ 10 dB  0.8709      452     1076       0.570     199955
+  5 dB  0.8133      380      930       0.621     171441
+  0 dB  0.6986      305      753       0.661     138389
+
+=== shallow_mel_s0 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.6912      462     1318       0.388     233103
+ 20 dB  0.5489      726     1715       0.225     319351
+ 10 dB  0.4259      858     1965       0.151     369226
+  5 dB  0.3491     1003     2184       0.110     416656
+  0 dB  0.3030     1205     2418       0.084     473424
+
+=== shallow_mel_s1 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.6906      462     1294       0.393     229997
+ 20 dB  0.5782      726     1445       0.266     283612
+ 10 dB  0.4435      858     1643       0.177     326807
+  5 dB  0.3735     1003     1760       0.135     360693
+  0 dB  0.3248     1205     1817       0.107     394068
+
+=== shallow_mel_s2 -> metrics_streaming.json
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.6332      462     1261       0.367     225631
+ 20 dB  0.4947      726     1556       0.217     298339
+ 10 dB  0.4013      858     1818       0.150     349850
+  5 dB  0.3455     1003     2016       0.114     394559
+  0 dB  0.3111     1205     2195       0.091     443974
+
+EXIT 0

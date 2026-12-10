@@ -1,0 +1,50 @@
+18 runs in the grid, 3 already done, 15 to train (3 at a time)
+  - shallow_cochlea_s0
+  - shallow_mel_s0
+  - medium_mel_s0
+  - deep_cochlea_s0
+  - deep_mel_s0
+  - shallow_cochlea_s1
+  - shallow_mel_s1
+  - medium_mel_s1
+  - deep_cochlea_s1
+  - deep_mel_s1
+  - shallow_cochlea_s2
+  - shallow_mel_s2
+  - medium_mel_s2
+  - deep_cochlea_s2
+  - deep_mel_s2
+started shallow_cochlea_s0 (4 CPU threads)
+started shallow_mel_s0 (4 CPU threads)
+started medium_mel_s0 (4 CPU threads)
+[1/15] done medium_mel_s0: clean 92.9% | 0 dB 36.4% (5.9 min)
+started deep_cochlea_s0 (4 CPU threads)
+[2/15] done shallow_mel_s0: clean 91.4% | 0 dB 35.9% (6.4 min)
+started deep_mel_s0 (4 CPU threads)
+[3/15] done shallow_cochlea_s0: clean 92.8% | 0 dB 69.0% (8.9 min)
+started shallow_cochlea_s1 (4 CPU threads)
+[4/15] done deep_mel_s0: clean 90.4% | 0 dB 35.3% (8.2 min)
+started shallow_mel_s1 (4 CPU threads)
+[5/15] done deep_cochlea_s0: clean 90.6% | 0 dB 63.2% (11.3 min)
+started medium_mel_s1 (4 CPU threads)
+[6/15] done shallow_cochlea_s1: clean 91.8% | 0 dB 71.0% (10.2 min)
+started deep_cochlea_s1 (4 CPU threads)
+[7/15] done shallow_mel_s1: clean 91.3% | 0 dB 34.4% (9.6 min)
+started deep_mel_s1 (4 CPU threads)
+[8/15] done medium_mel_s1: clean 91.7% | 0 dB 35.5% (9.1 min)
+started shallow_cochlea_s2 (4 CPU threads)
+[9/15] done deep_cochlea_s1: clean 91.1% | 0 dB 66.7% (16.8 min)
+started shallow_mel_s2 (4 CPU threads)
+[10/15] done deep_mel_s1: clean 92.3% | 0 dB 35.6% (13.0 min)
+started medium_mel_s2 (4 CPU threads)
+[11/15] done shallow_cochlea_s2: clean 91.7% | 0 dB 70.1% (13.9 min)
+started deep_cochlea_s2 (4 CPU threads)
+[12/15] done shallow_mel_s2: clean 90.8% | 0 dB 37.2% (9.8 min)
+started deep_mel_s2 (4 CPU threads)
+[13/15] done medium_mel_s2: clean 92.1% | 0 dB 38.7% (9.1 min)
+[14/15] done deep_cochlea_s2: clean 90.9% | 0 dB 71.2% (12.6 min)
+[15/15] done deep_mel_s2: clean 90.5% | 0 dB 35.8% (7.4 min)
+
+grid finished in 53.2 min
+figures -> results\tuned\figures
+tables  -> results\tuned\summary.md

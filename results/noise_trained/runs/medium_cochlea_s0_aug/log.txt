@@ -1,0 +1,45 @@
+=== medium_cochlea_s0_aug: Model 2 - primary cortex (medium SNN) | input 'cochlea' | 35,720 params
+    multi-condition training (p=0.8, SNR (0.0, 20.0) dB) | 30 epochs | device cpu
+front end computed for val in 3.6s
+epoch   1/30 | loss 1.3107 | train 0.379 | val 0.670 | spikes/clip in   483 net    849 | 34.9s
+epoch   2/30 | loss 0.8914 | train 0.646 | val 0.770 | spikes/clip in   483 net    842 | 34.5s
+epoch   3/30 | loss 0.7439 | train 0.703 | val 0.813 | spikes/clip in   483 net    973 | 36.8s
+epoch   4/30 | loss 0.6570 | train 0.735 | val 0.827 | spikes/clip in   483 net    951 | 44.2s
+epoch   5/30 | loss 0.5887 | train 0.766 | val 0.807 | spikes/clip in   483 net   1042 | 42.5s
+epoch   6/30 | loss 0.5773 | train 0.770 | val 0.884 | spikes/clip in   483 net   1002 | 44.9s
+epoch   7/30 | loss 0.5394 | train 0.789 | val 0.904 | spikes/clip in   483 net    995 | 45.3s
+epoch   8/30 | loss 0.5097 | train 0.799 | val 0.901 | spikes/clip in   483 net    903 | 44.8s
+epoch   9/30 | loss 0.4916 | train 0.808 | val 0.897 | spikes/clip in   483 net    981 | 45.5s
+epoch  10/30 | loss 0.4741 | train 0.812 | val 0.910 | spikes/clip in   483 net    850 | 45.5s
+epoch  11/30 | loss 0.4584 | train 0.827 | val 0.905 | spikes/clip in   483 net    884 | 49.1s
+epoch  12/30 | loss 0.4409 | train 0.830 | val 0.911 | spikes/clip in   483 net    870 | 36.9s
+epoch  13/30 | loss 0.4344 | train 0.830 | val 0.906 | spikes/clip in   483 net    915 | 42.1s
+epoch  14/30 | loss 0.4150 | train 0.838 | val 0.912 | spikes/clip in   483 net    942 | 45.1s
+epoch  15/30 | loss 0.3946 | train 0.847 | val 0.920 | spikes/clip in   483 net    872 | 41.9s
+epoch  16/30 | loss 0.3998 | train 0.848 | val 0.909 | spikes/clip in   483 net    814 | 37.1s
+epoch  17/30 | loss 0.3808 | train 0.852 | val 0.928 | spikes/clip in   483 net    889 | 44.7s
+epoch  18/30 | loss 0.3854 | train 0.853 | val 0.922 | spikes/clip in   483 net    876 | 43.7s
+epoch  19/30 | loss 0.3756 | train 0.856 | val 0.928 | spikes/clip in   483 net    832 | 36.6s
+epoch  20/30 | loss 0.3643 | train 0.857 | val 0.924 | spikes/clip in   483 net    879 | 35.8s
+epoch  21/30 | loss 0.3524 | train 0.864 | val 0.928 | spikes/clip in   483 net    878 | 42.2s
+epoch  22/30 | loss 0.3496 | train 0.867 | val 0.928 | spikes/clip in   483 net    888 | 39.0s
+epoch  23/30 | loss 0.3492 | train 0.863 | val 0.926 | spikes/clip in   483 net    886 | 38.7s
+epoch  24/30 | loss 0.3539 | train 0.864 | val 0.928 | spikes/clip in   483 net    893 | 46.4s
+=== medium_cochlea_s0_aug: Model 2 - primary cortex (medium SNN) | input 'cochlea' | 35,720 params
+    multi-condition training (p=0.8, SNR (0.0, 20.0) dB) | 30 epochs | device cpu
+front end computed for val in 3.9s
+resumed from checkpoint: epochs 1-24 already done
+epoch  25/30 | loss 0.3449 | train 0.866 | val 0.929 | spikes/clip in   483 net    889 | 39.1s
+epoch  26/30 | loss 0.3352 | train 0.871 | val 0.933 | spikes/clip in   483 net    887 | 40.1s
+epoch  27/30 | loss 0.3323 | train 0.870 | val 0.931 | spikes/clip in   483 net    892 | 40.8s
+epoch  28/30 | loss 0.3402 | train 0.871 | val 0.933 | spikes/clip in   483 net    890 | 41.9s
+epoch  29/30 | loss 0.3293 | train 0.873 | val 0.929 | spikes/clip in   483 net    891 | 40.6s
+epoch  30/30 | loss 0.3312 | train 0.873 | val 0.928 | spikes/clip in   483 net    891 | 39.6s
+best epoch 26 (val acc 0.9333), trained in 20.7 min; evaluating on the test set at every SNR / noise type ...
+test results (mean over noise types):
+   SNR     acc   in spk  net spk  acc/1k spk     SynOps
+ clean  0.9221      495      877       0.672     262646
+ 20 dB  0.9183      457      843       0.706     246567
+ 10 dB  0.9101      385      761       0.794     214078
+  5 dB  0.8831      325      676       0.883     185064
+  0 dB  0.8152      258      545       1.015     148485

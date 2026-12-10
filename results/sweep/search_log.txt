@@ -1,0 +1,35 @@
+10 runs, 0 already done, 10 to train (3 at a time)
+  - medium_cochlea_delta6_range0_s0
+  - medium_cochlea_delta6_range30_s0
+  - medium_cochlea_delta6_range40_s0
+  - medium_cochlea_delta10_range0_s0
+  - medium_cochlea_delta10_range30_s0
+  - medium_cochlea_delta10_range40_s0
+  - medium_cochlea_delta14_range0_s0
+  - medium_cochlea_delta14_range30_s0
+  - medium_cochlea_delta14_range40_s0
+  - medium_mel_reference_s0
+started medium_cochlea_delta6_range0_s0 (4 CPU threads)
+started medium_cochlea_delta6_range30_s0 (4 CPU threads)
+started medium_cochlea_delta6_range40_s0 (4 CPU threads)
+[1/10] done medium_cochlea_delta6_range0_s0: val: clean 84.0% | 0 dB 42.8% (6.8 min)
+started medium_cochlea_delta10_range0_s0 (4 CPU threads)
+[2/10] done medium_cochlea_delta6_range40_s0: val: clean 91.7% | 0 dB 57.7% (7.0 min)
+started medium_cochlea_delta10_range30_s0 (4 CPU threads)
+[3/10] done medium_cochlea_delta6_range30_s0: val: clean 93.2% | 0 dB 64.7% (7.1 min)
+started medium_cochlea_delta10_range40_s0 (4 CPU threads)
+[4/10] done medium_cochlea_delta10_range0_s0: val: clean 88.5% | 0 dB 42.1% (7.1 min)
+started medium_cochlea_delta14_range0_s0 (4 CPU threads)
+[5/10] done medium_cochlea_delta10_range30_s0: val: clean 93.9% | 0 dB 69.1% (7.3 min)
+started medium_cochlea_delta14_range30_s0 (4 CPU threads)
+[6/10] done medium_cochlea_delta10_range40_s0: val: clean 92.4% | 0 dB 51.7% (7.3 min)
+started medium_cochlea_delta14_range40_s0 (4 CPU threads)
+[7/10] done medium_cochlea_delta14_range0_s0: val: clean 90.5% | 0 dB 39.6% (7.8 min)
+started medium_mel_reference_s0 (4 CPU threads)
+[8/10] done medium_cochlea_delta14_range30_s0: val: clean 93.2% | 0 dB 55.2% (8.3 min)
+[9/10] done medium_cochlea_delta14_range40_s0: val: clean 92.4% | 0 dB 41.6% (8.2 min)
+[10/10] done medium_mel_reference_s0: val: clean 87.7% | 0 dB 45.2% (3.6 min)
+
+best on validation so far: delta 10, range 30 (score 85.4)
+summary -> results\sweep\summary.md
+figure  -> results\sweep\sweep.png

@@ -1,0 +1,41 @@
+=== cnn_mel_s2: non-spiking CNN baseline | input 'mel' | 60,660 params | 9,603,328 MACs/clip
+    clean training | 30 epochs | device cpu
+front end computed for train + val in 1.9s
+epoch   1/30 | loss 1.0908 | train 0.615 | val 0.774 | 9.4s
+epoch   2/30 | loss 0.5230 | train 0.873 | val 0.838 | 9.2s
+epoch   3/30 | loss 0.2528 | train 0.934 | val 0.501 | 8.8s
+epoch   4/30 | loss 0.1651 | train 0.951 | val 0.910 | 10.8s
+epoch   5/30 | loss 0.1201 | train 0.961 | val 0.910 | 11.8s
+epoch   6/30 | loss 0.1020 | train 0.969 | val 0.843 | 11.4s
+epoch   7/30 | loss 0.0782 | train 0.974 | val 0.761 | 11.3s
+epoch   8/30 | loss 0.0753 | train 0.976 | val 0.973 | 8.1s
+epoch   9/30 | loss 0.0667 | train 0.979 | val 0.965 | 9.5s
+epoch  10/30 | loss 0.0596 | train 0.980 | val 0.951 | 10.4s
+epoch  11/30 | loss 0.0498 | train 0.984 | val 0.944 | 10.1s
+epoch  12/30 | loss 0.0512 | train 0.983 | val 0.931 | 10.4s
+epoch  13/30 | loss 0.0472 | train 0.984 | val 0.954 | 8.0s
+epoch  14/30 | loss 0.0408 | train 0.987 | val 0.958 | 7.8s
+epoch  15/30 | loss 0.0401 | train 0.987 | val 0.980 | 7.9s
+epoch  16/30 | loss 0.0361 | train 0.988 | val 0.973 | 7.8s
+epoch  17/30 | loss 0.0318 | train 0.989 | val 0.970 | 7.9s
+epoch  18/30 | loss 0.0305 | train 0.990 | val 0.967 | 7.9s
+epoch  19/30 | loss 0.0297 | train 0.990 | val 0.975 | 8.0s
+epoch  20/30 | loss 0.0245 | train 0.993 | val 0.980 | 7.9s
+epoch  21/30 | loss 0.0227 | train 0.993 | val 0.981 | 8.0s
+epoch  22/30 | loss 0.0210 | train 0.993 | val 0.980 | 7.7s
+epoch  23/30 | loss 0.0201 | train 0.994 | val 0.978 | 8.0s
+epoch  24/30 | loss 0.0177 | train 0.994 | val 0.979 | 7.8s
+epoch  25/30 | loss 0.0172 | train 0.994 | val 0.981 | 7.8s
+epoch  26/30 | loss 0.0167 | train 0.996 | val 0.980 | 7.8s
+epoch  27/30 | loss 0.0158 | train 0.996 | val 0.982 | 7.8s
+epoch  28/30 | loss 0.0153 | train 0.996 | val 0.981 | 7.9s
+epoch  29/30 | loss 0.0156 | train 0.995 | val 0.983 | 7.9s
+epoch  30/30 | loss 0.0141 | train 0.996 | val 0.983 | 7.9s
+best epoch 29 (val acc 0.9830), trained in 4.4 min; testing at every SNR / noise type ...
+test results (mean over noise types):
+   SNR     acc
+ clean  0.9873
+ 20 dB  0.9776
+ 10 dB  0.9617
+  5 dB  0.9408
+  0 dB  0.8825
